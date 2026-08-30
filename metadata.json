@@ -1,0 +1,6 @@
+{
+  "name": "NumsWalls - Premium Canvas Prints & Wall Decor",
+  "description": "Karachi's leading canvas digital printing studio. 400 GSM waterproof canvas, fade-resistant inks, borderless wooden mounting, custom photo prints, and easy WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
